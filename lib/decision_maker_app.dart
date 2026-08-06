@@ -1,4 +1,4 @@
-import 'package:decision_maker_app/gradient_background.dart';
+import 'package:decision_maker_app/widgets/gradient_background.dart';
 import 'package:flutter/material.dart';
 
 class DecisionMakerApp extends StatelessWidget {

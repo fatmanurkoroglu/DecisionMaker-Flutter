@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:decision_maker_app/decision_maker_screen.dart';
+import 'package:decision_maker_app/widgets/decision_maker_screen.dart';
 
 class GradientBackground extends StatelessWidget {
   const GradientBackground({super.key});
